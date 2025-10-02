@@ -1,4 +1,5 @@
 import './style.css'
+import './solid/01-srp'
 
 import typescriptLogo from '/typescript.svg'
 import viteLogo from '/vite.svg'
